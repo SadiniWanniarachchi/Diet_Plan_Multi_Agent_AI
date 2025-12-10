@@ -107,7 +107,7 @@ graph TB
 
 #### 1. Clone the Repository
 ```bash
-git clone https://github.com/Wimukthi316/Diet_Plan_AI_Agent.git
+git clone https://github.com/SadiniWanniarachchi/Diet_Plan_Multi_Agent_AI.git
 cd Diet_Plan_AI_Agent
 ```
 
